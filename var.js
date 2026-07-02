@@ -1,0 +1,9 @@
+//var-old, redeclaration, reassigned
+
+var x=10;
+var y=20;
+
+console.log(x+y);
+
+var x=11;
+console.log(x);
